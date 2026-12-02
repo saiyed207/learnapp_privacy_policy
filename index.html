@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Parrot Learn</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0d6efd;
+      --border: #e2e8f0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --card: #1e293b;
+        --text: #f8fafc;
+        --muted: #cbd5e1;
+        --accent: #38bdf8;
+        --border: #334155;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.9rem;
+      color: var(--accent);
+    }
+    .meta {
+      margin: 0 0 24px;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    h2 {
+      margin: 26px 0 10px;
+      font-size: 1.2rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    p, li {
+      font-size: 0.98rem;
+      color: var(--text);
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 14px;
+    }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+      padding: 2px 6px;
+      border-radius: 6px;
+      background: rgba(148, 163, 184, 0.16);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy for Parrot Learn</h1>
+    <p class="meta">
+      <strong>Package Name:</strong> <code>com.parrotlearn.javagoat</code><br />
+      <strong>Effective Date:</strong> December 2, 2026<br />
+      <strong>Contact Email:</strong> <a href="mailto:saiyedkhan215@gmail.com">saiyedkhan215@gmail.com</a>
+    </p>
+
+    <p>
+      This Privacy Policy explains how <strong>Parrot Learn</strong> (<code>com.parrotlearn.javagoat</code>) collects,
+      uses, stores, and protects your information when you use our Android mobile application. By using Parrot Learn,
+      you agree to the practices described in this policy.
+    </p>
+
+    <h2>1. Information We Collect</h2>
+    <p>We collect only the minimum information needed to provide account sign-in, cloud progress sync, and interactive language lessons:</p>
+    <ul>
+      <li>
+        <strong>Account &amp; Profile Information (via Google Sign-In):</strong> When you sign in using Google Sign-In,
+        we receive your Firebase User ID (UID), Google display name, and optional profile photo URL. We do not collect
+        or store your Google password.
+      </li>
+      <li>
+        <strong>Learning Activity &amp; App Preferences:</strong> We store your enrolled languages, completed lessons,
+        quiz accuracy, XP earned, daily study dates, current and longest streaks, daily XP goal, audio playback setting,
+        and leaderboard visibility preference.
+      </li>
+      <li>
+        <strong>Device Storage (Local Preferences):</strong> A small local preference flag is stored on your device to
+        remember whether you have completed the initial onboarding screen.
+      </li>
+    </ul>
+
+    <h2>2. How We Use Your Information</h2>
+    <ul>
+      <li>Authenticate your account securely through Google Sign-In and Firebase Authentication.</li>
+      <li>Save and synchronize your lessons, XP, streaks, and daily goals across sessions using Cloud Firestore.</li>
+      <li>Display your public rank on the in-app leaderboard if you choose to remain visible.</li>
+      <li>Personalize your greeting, avatar, and spoken pronunciation preferences.</li>
+    </ul>
+
+    <h2>3. Public Leaderboard &amp; Privacy Controls</h2>
+    <p>
+      Parrot Learn includes an optional global XP leaderboard. If enabled, other signed-in learners can view your
+      chosen display name, total XP, current streak days, active language indicator, and completed lesson count.
+      Your email address and private learning history are <strong>never</strong> shown on the leaderboard. You can hide
+      yourself from the leaderboard or edit your display name at any time from the <strong>Settings</strong> tab.
+    </p>
+
+    <h2>4. Permissions &amp; On-Device Features</h2>
+    <ul>
+      <li>
+        <strong>Internet Access (<code>INTERNET</code>):</strong> Used strictly to sign in with Google and sync your
+        learning progress with Firebase.
+      </li>
+      <li>
+        <strong>Text-to-Speech Audio:</strong> Pronunciation playback uses Android's built-in Text-to-Speech engine on
+        your device. Parrot Learn does <strong>not</strong> access your microphone or record audio.
+      </li>
+      <li>
+        <strong>No Sensitive Permissions:</strong> The app does not request access to your location, camera, contacts,
+        SMS, call logs, or external media storage.
+      </li>
+    </ul>
+
+    <h2>5. Third-Party Services &amp; Data Sharing</h2>
+    <p>
+      We do <strong>not</strong> sell, rent, or trade your personal information, and we do not include third-party
+      advertising or ad-tracking SDKs. We rely on the following Google services strictly for core app functionality:
+    </p>
+    <ul>
+      <li><strong>Google Sign-In / Credential Manager</strong> for user authentication.</li>
+      <li><strong>Google Firebase Authentication &amp; Cloud Firestore</strong> for secure account management and encrypted cloud data storage.</li>
+    </ul>
+    <p>
+      For details on how Google handles data in these services, please review the
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
+    </p>
+
+    <h2>6. Data Security &amp; Retention</h2>
+    <p>
+      All data transmitted between the app and Firebase is encrypted in transit using HTTPS/TLS, and Firestore access is
+      protected by strict owner-only security rules. We retain your profile and learning history only for as long as
+      your account remains active.
+    </p>
+
+    <h2>7. Your Rights &amp; Data Deletion</h2>
+    <p>You can manage or request deletion of your data at any time:</p>
+    <ul>
+      <li>Edit your display name or turn off leaderboard visibility directly in the app's <strong>Settings</strong> screen.</li>
+      <li>Sign out from your account in <strong>Settings</strong>.</li>
+      <li>
+        Request permanent deletion of your Parrot Learn account and all associated Firestore progress data by emailing
+        <a href="mailto:saiyedkhan215@gmail.com">saiyedkhan215@gmail.com</a> with the subject
+        <em>"Parrot Learn Account Deletion Request"</em>. Deletion requests are processed promptly, typically within 7 business days.
+      </li>
+    </ul>
+
+    <h2>8. Children's Privacy</h2>
+    <p>
+      Parrot Learn does not knowingly collect personal information from children under the age of 13 (or the minimum
+      digital consent age in your jurisdiction) without verifiable parental consent. If you believe a child has provided
+      personal data through the app, please contact us at
+      <a href="mailto:saiyedkhan215@gmail.com">saiyedkhan215@gmail.com</a> so we can promptly delete the information.
+    </p>
+
+    <h2>9. Changes to This Privacy Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time to reflect app updates or legal requirements. Any changes will
+      be posted on this page with an updated effective date.
+    </p>
+
+    <h2>10. Contact Us</h2>
+    <p>
+      If you have questions about this Privacy Policy or your data in Parrot Learn, please contact:<br />
+      <strong>Email:</strong> <a href="mailto:saiyedkhan215@gmail.com">saiyedkhan215@gmail.com</a>
+    </p>
+  </main>
+</body>
+</html>
